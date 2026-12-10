@@ -54,6 +54,11 @@ Explore our focused micro-apps built for quick, delightful experiences:
     <h3><a href="https://loopback-labs.github.io/househelp-page/">Househelp</a></h3>
     <p>A simple tool to organize and manage household help. Manage Attendance, Payments, and more.</p>
   </div>
+  <div class="card">
+    <img class="card-logo" src="/assets/logos/wishwall%20logo.png" alt="Wish Wall logo">
+    <h3><a href="https://wishwall.merchandice.in/">Wish Wall</a></h3>
+    <p>Create a digital wish wall. Collect messages, photos, videos, GIFs, and sketches from friends and family.</p>
+  </div>
 </div>
 
 ## Contact

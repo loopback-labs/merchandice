@@ -64,6 +64,11 @@ Explore our focused micro-apps built for quick, delightful experiences:
     <h3><a href="https://anonfeedback.merchandice.in/">HonestBox</a></h3>
     <p>Get honest, anonymous feedback from friends and colleagues. Share your thoughts without revealing your identity through our secure platform.</p>
   </div>
+  <div class="card">
+    <img class="card-logo" src="/assets/logos/safarscore%20logo.png" alt="SafarScore logo">
+    <h3><a href="https://safarscore.merchandice.in/">SafarScore</a></h3>
+    <p>Search any Indian train and read passenger reviews of cleanliness, punctuality, food, staff, and safety — segregated by travel class. No login required.</p>
+  </div>
 </div>
 
 ## Contact

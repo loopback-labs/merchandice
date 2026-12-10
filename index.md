@@ -40,8 +40,8 @@ Explore our focused micro-apps built for quick, delightful experiences:
     <p>A simple wall for collecting memories, snapshots in one place.</p>
   </div>
   <div class="card">
-    <img class="card-logo" src="/assets/logos/lovecalc%20logo.tiff" alt="Love Calculator logo">
-    <h3><a href="https://lovemeter.merchandice.in/">Love Calculator</a></h3>
+    <img class="card-logo" src="/assets/logos/lovemeter%20logo.png" alt="Lovemeter logo">
+    <h3><a href="https://lovemeter.merchandice.in/">Lovemeter</a></h3>
     <p>A simple love calculator to explore compatibility between two people, just for fun.</p>
   </div>
   <div class="card">
@@ -53,6 +53,16 @@ Explore our focused micro-apps built for quick, delightful experiences:
     <img class="card-logo" src="/assets/logos/househelp.png" alt="Househelp logo">
     <h3><a href="https://loopback-labs.github.io/househelp-page/">Househelp</a></h3>
     <p>A simple tool to organize and manage household help. Manage Attendance, Payments, and more.</p>
+  </div>
+  <div class="card">
+    <img class="card-logo" src="/assets/logos/wishwall%20logo.png" alt="Wish Wall logo">
+    <h3><a href="https://wishwall.merchandice.in/">Wish Wall</a></h3>
+    <p>Create a digital wish wall. Collect messages, photos, videos, GIFs, and sketches from friends and family.</p>
+  </div>
+  <div class="card">
+    <img class="card-logo" src="/assets/logos/honestbox%20logo.png" alt="HonestBox logo">
+    <h3><a href="https://anonfeedback.merchandice.in/">HonestBox</a></h3>
+    <p>Get honest, anonymous feedback from friends and colleagues. Share your thoughts without revealing your identity through our secure platform.</p>
   </div>
 </div>
 
